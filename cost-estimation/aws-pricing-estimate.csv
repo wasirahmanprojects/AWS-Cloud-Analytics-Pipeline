@@ -1,0 +1,23 @@
+﻿Estimate summary
+Upfront cost,Monthly cost,Total 12 months cost,Currency
+0,215.31,2583.72,USD
+,,* Includes upfront cost
+
+
+Detailed Estimate
+Group hierarchy,Region,Description,Service,Upfront,Monthly,First 12 months total,Currency,Configuration summary
+RetailCo AWS Analytics Architecture (ca-central-1) Price Calculation,Canada (Central),"Data lake: S3 Standard for recent and curated data, Glacier Instant Retrieval for history older than 90 days",S3 Standard,0,4.28,51.36,USD,"S3 Standard storage (160 GB per month), PUT, COPY, POST, LIST requests to S3 Standard (10000), GET, SELECT, and all other requests from S3 Standard (500000), Data returned by S3 Select (0 GB per month), Data scanned by S3 Select (0 GB per month)"
+RetailCo AWS Analytics Architecture (ca-central-1) Price Calculation,Canada (Central),"Data lake: S3 Standard for recent and curated data, Glacier Instant Retrieval for history older than 90 days",S3 Glacier Instant Retrieval,0,3.26,39.12,USD,"S3 Glacier Instant Retrieval storage (505 GB per month), GET, SELECT, and all other requests from S3 Glacier Instant Retrieval (10000), Lifecycle Transition requests (1500), Data Retrievals (20 GB per month), Data returned by S3 Select (0 GB per month), Data scanned by S3 Select (0 GB per month)"
+RetailCo AWS Analytics Architecture (ca-central-1) Price Calculation,Canada (Central),Nightly POS CSV transfer from head office to Amazon S3,AWS DataSync,0,0.19,2.28,USD,"Choose a DataSync Task Mode (Basic), Total data copied by AWS DataSync per month (15 GB)"
+RetailCo AWS Analytics Architecture (ca-central-1) Price Calculation,Canada (Central),"Nightly CSV-to-Parquet ETL, crawler and Data Catalog",AWS Glue ETL jobs and interactive sessions,0,7.08,84.96,USD,"Number of DPUs for Apache Spark job (2), Number of DPUs for Python Shell job (0.0625), Glue version (Glue version 5.1 and below), Glue version (Glue version 5.1 and below)"
+RetailCo AWS Analytics Architecture (ca-central-1) Price Calculation,Canada (Central),"Nightly CSV-to-Parquet ETL, crawler and Data Catalog",AWS Glue Data Catalog storage requests,0,0.7,8.40,USD,"Number of Objects stored (0.06 million per month), Number of access requests (0.1 million per month)"
+RetailCo AWS Analytics Architecture (ca-central-1) Price Calculation,Canada (Central),"Nightly CSV-to-Parquet ETL, crawler and Data Catalog",AWS Glue Crawlers,0,2.2,26.40,USD,Number of crawlers (1)
+RetailCo AWS Analytics Architecture (ca-central-1) Price Calculation,Canada (Central),Ad-hoc SQL queries on curated Parquet data,Amazon Athena,0,9.8,117.60,USD,"Total number of queries (60 per day), Amount of data scanned per query (1 GB)"
+RetailCo AWS Analytics Architecture (ca-central-1) Price Calculation,Canada (Central),"Weekly sales performance dashboards for 50 store managers (Readers), built by 2 analysts (Authors), using SPICE with a weekly refresh.","Amazon QuickSight Readers, Authors, SPICE",0,186,2232.00,USD,"SPICE capacity in gigabytes (GB) (10), Number of Authors (2), Number of Readers (50), Number of Reader Pros (0), Number of Author Pros (0)"
+RetailCo AWS Analytics Architecture (ca-central-1) Price Calculation,Canada (Central),"Customer managed key for SSE-KMS encryption of S3, Glue Data Catalog and Athena query results",AWS Key Management Service,0,1.3,15.60,USD,"Number of customer managed Customer Master Keys (CMK) (1), Number of symmetric requests (100000)"
+RetailCo AWS Analytics Architecture (ca-central-1) Price Calculation,Canada (Central),Audit trail of management events and S3 data events for raw transaction data access,AWS CloudTrail,0,0.5,6.00,USD,"Management events units (exact number), Management event trails (1), Read management trails (1), Data events units (exact number), S3 trails (1), Lambda trails (0), Network activity events units (millions), Network activity event trails (0), Insight events units (millions), Number of trails and/or event data stores where Insights events are enabled (0), Number of management events (100000 per month), S3 operations (500000 per month), Lambda data events ( per month)"
+
+
+
+Acknowledgement
+"* AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services."
